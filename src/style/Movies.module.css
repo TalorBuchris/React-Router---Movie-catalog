@@ -1,0 +1,12 @@
+.allMovies{
+    display: flex;
+    justify-content: space-around;
+}
+.card{
+    border: 2px solid #609f60;
+    border-radius: 5px;
+    background-color: #93f893;
+    padding: 30px;
+    margin: 15px;
+    height: 15vh;
+}
